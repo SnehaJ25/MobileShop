@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MobileShop", "MobileShop\MobileShop.csproj", "{C2AA2551-595F-4645-BF64-7C2082E5648A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2AA2551-595F-4645-BF64-7C2082E5648A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2AA2551-595F-4645-BF64-7C2082E5648A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2AA2551-595F-4645-BF64-7C2082E5648A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2AA2551-595F-4645-BF64-7C2082E5648A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB0766A0-3E16-4F42-BC21-757AC8C5BA60}
+	EndGlobalSection
+EndGlobal
